@@ -1,0 +1,205 @@
+/* Custom overrides for external stylesheet */
+
+/* Dark mode overrides */
+.dark {
+  color-scheme: dark;
+}
+
+/* Typography */
+body,
+button,
+input,
+select,
+textarea {
+  font-family: var(--font-geist-sans), sans-serif;
+}
+
+/* Font size hierarchy */
+.text-xs {
+  font-size: 0.875rem !important;
+}
+
+.text-sm {
+  font-size: 1rem !important;
+}
+
+.text-base {
+  font-size: 1.1rem !important;
+}
+
+.text-lg {
+  font-size: 1.25rem !important;
+}
+
+.text-xl {
+  font-size: 1.5rem !important;
+}
+
+.text-2xl {
+  font-size: 1.75rem !important;
+}
+
+.text-3xl {
+  font-size: 2rem !important;
+}
+
+.text-4xl {
+  font-size: 2.5rem !important;
+}
+
+.text-5xl {
+  font-size: 3.5rem !important;
+}
+
+/* Button styling */
+button,
+.button {
+  font-size: 1.25rem !important;
+  padding: 0.75rem 1.5rem !important;
+  margin: 0.25rem !important;
+  border-radius: 13px !important;
+  transition: all 0.2s ease-in-out !important;
+}
+
+button:hover,
+.button:hover {
+  transform: translateY(-1px) !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+button:active,
+.button:active {
+  transform: translateY(0) !important;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Icon styling */
+.lucide {
+  width: 1.5em !important;
+  height: 1.5em !important;
+  vertical-align: middle !important;
+}
+
+/* Badge/tag styling */
+.badge {
+  font-size: 1.1rem !important;
+  padding: 0.5rem 1rem !important;
+  margin: 0.25rem !important;
+  border-radius: 13px !important;
+  display: inline-flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  transition: all 0.2s ease !important;
+}
+
+.badge:hover {
+  transform: translateY(-1px) !important;
+}
+
+/* Card styling */
+.card {
+  border-radius: 13px !important;
+  overflow: hidden !important;
+  transition: all 0.3s ease !important;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card:hover {
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1) !important;
+}
+
+.card-header {
+  padding: 1.5rem 1.5rem 0.75rem 1.5rem !important;
+}
+
+.card-content {
+  padding: 1.5rem !important;
+}
+
+/* Input styling */
+input,
+textarea,
+select {
+  border-radius: 13px !important;
+  padding: 0.75rem 1rem !important;
+  transition: all 0.2s ease !important;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.2) !important;
+}
+
+/* Radio button styling */
+[data-radix-collection-item] {
+  cursor: pointer !important;
+}
+
+[data-radix-collection-item]:hover {
+  opacity: 0.9 !important;
+}
+
+.radio-label {
+  display: flex !important;
+  align-items: center !important;
+  gap: 0.5rem !important;
+  padding: 0.75rem !important;
+  border-radius: 13px !important;
+  transition: all 0.2s ease !important;
+  cursor: pointer !important;
+}
+
+.radio-label:hover {
+  background-color: rgba(255, 255, 255, 0.05) !important;
+}
+
+/* Spacing utilities */
+.space-y-4 > * {
+  margin-top: 1rem !important;
+  margin-bottom: 1rem !important;
+}
+
+.space-y-6 > * {
+  margin-top: 1.5rem !important;
+  margin-bottom: 1.5rem !important;
+}
+
+.gap-2 {
+  gap: 0.75rem !important;
+}
+
+.gap-4 {
+  gap: 1.25rem !important;
+}
+
+/* Dark mode specific overrides */
+.dark .card {
+  background-color: hsl(var(--card));
+  border-color: hsl(var(--border));
+}
+
+.dark .badge {
+  background-color: hsl(var(--primary));
+  color: hsl(var(--primary-foreground));
+}
+
+.dark input,
+.dark textarea,
+.dark select {
+  background-color: hsl(var(--input));
+  color: hsl(var(--foreground));
+  border-color: hsl(var(--border));
+}
+
+/* Custom button colors */
+.btn-beige {
+  background-color: #e8d5b5 !important;
+  color: #000000 !important;
+  border: 1px solid #d9c6a6 !important;
+}
+
+.btn-beige:hover {
+  background-color: #d9c6a6 !important;
+}
+
